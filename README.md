@@ -1,2 +1,29 @@
+Proyecto de Aula - Lógica de Programación (SD1002) | 2026-II
 # Sistema-de-control-de-calificaciones
 El programa permite llevar un control de notas, datos de estudiantes, y cálculo de definitivas. Adicional a esto, permite corregir la información siempre que sea necesario, o simplemente visualizarla para obtener la información.
+
+
+## Integrantes
+Juan Pablo Monsalve Yarce
+
+## Descripción del Problema
+En entornos académicos, el cálculo manual de notas por porcentajes y la clasificación cualitativa del rendimiento estudiantil puede generar errores aritméticos y pérdida de tiempo. Este programa soluciona esa necesidad mediante una aplicación en C++ que automatiza el registro de estudiantes, valida los porcentajes de evaluación y determina el nivel de desempeño académico.
+
+## Funcionalidades
+1. **Registro de estudiantes:** Permite ingresar uno o varios estudiantes con su nombre completo y número de cédula.
+2. **Registro de calificaciones:** Asigna evaluaciones (nombre, nota de 0.0 a 5.0 y porcentaje) a un estudiante específico, validando que la suma de porcentajes no supere el 100%.
+3. **Mostrar estudiante:** Muestra el listado completo de estudiantes registrados junto con su identificación.
+4. **Consultar notas del estudiante:** Despliega el detalle de evaluaciones, notas y porcentajes registrados para un estudiante seleccionado.
+5. **Consultar resultado final:** Calcula la nota definitiva  y clasifica el desempeño según la escala institucional:
+   * **0.0 - 2.9:** Bajo
+   * **3.0 - 3.9:** Básico
+   * **4.0 - 4.7:** Alto
+   * **4.8 - 5.0:** Superior
+6. **Corregir datos del estudiante:** Permite modificar el nombre o la cédula de un estudiante ya registrado.
+7. **Corregir nota:** Permite actualizar la calificación de una evaluación específica sin tener que reingresar todas las notas.
+
+## Estructura del Repositorio
+```text
+sistema-control-calificaciones/
+├── main.cpp        # Código fuente principal con estructuras y funciones
+└── README.md       # Documentación del proyecto
