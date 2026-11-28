@@ -25,9 +25,16 @@ En entornos académicos, el cálculo manual de notas por porcentajes y la clasif
 ## Estructura del Repositorio
 ```text
 sistema-control-calificaciones/
-├── main.cpp        # Código fuente principal con estructuras y funciones
-└── README.md       # Documentación del proyecto
+├── proyectofinal.cpp    # Código fuente principal con estructuras y funciones modulares
+└── README.md            # Documentación del proyecto
 ```
+## Instrucciones De Compilacion
+g++ proyectofinal.cpp -o proyectofinal
+./proyectofinal
+
+Desde un IDE (VS Code, Dev-C++ o Code::Blocks):
+Abrir el archivo proyectofinal.cpp.
+Compilar y ejecutar el proyecto (Ctrl + F5 o botón Run en VS Code / F11 en Dev-C++).
 
 ## Ejemplos de uso 
 Menu de control de calificaciones:
