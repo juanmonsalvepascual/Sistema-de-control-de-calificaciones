@@ -27,3 +27,25 @@ En entornos académicos, el cálculo manual de notas por porcentajes y la clasif
 sistema-control-calificaciones/
 ├── main.cpp        # Código fuente principal con estructuras y funciones
 └── README.md       # Documentación del proyecto
+```
+
+## Ejemplos de uso 
+Menu de control de calificaciones:
+1. Registro de estudiantes.
+2. Registro de calificaciones.
+3. Mostrar estudiante.
+4. Mostrar notas del estudiante.
+5. Consultar resultado final.
+6. Corregir datos de estudiante.
+7. Corregir nota de estudiante.
+0. Salir.
+> 5
+
+Seleccione el estudiante: 1
+Estudiante: Juan Pablo
+Nota definitiva: 4.35
+Desempeno: Alto
+
+
+
+
